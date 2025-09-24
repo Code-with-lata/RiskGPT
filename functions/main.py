@@ -96,15 +96,7 @@ JSON format:
 # ----------- Cloud Function -----------
 @functions_framework.http
 def riskgpt(request):
-    """
-    HTTP Cloud Function to generate RiskGPT JSON report.
-    Accepts JSON POST requests:
-    {
-        "text": "Applicant details here",
-        "file": "base64 encoded PDF/IMAGE content",
-        "file_type": "pdf/png/jpg/jpeg"
-    }
-    """
+    
     if request.method != "POST":
             return jsonify({"error": "Only POST requests are allowed"}), 405
 
